@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+
+{% block title %}Favorite Foods{% endblock %}
+
+{% block content %}
+<h1>{{ title }}</h1>
+<ul>
+    {% for food in foods %}
+        <li>{{ food }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}
