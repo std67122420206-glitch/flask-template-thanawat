@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+
+{% block title %}Favorite movies{% endblock %}
+
+{% block content %}
+<h1>{{ title }}</h1>
+<ul>
+    {% for movie in movies %}
+        <li>{{ movie }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}
